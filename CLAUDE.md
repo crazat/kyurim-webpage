@@ -1,5 +1,36 @@
 # CLAUDE.md - 규림한의원 청주점 웹사이트
 
+## 2026-06-04: 웨딩 이벤트 두 번째 D-30 이미지 교체 + 운영 배포
+
+### Context
+사용자가 `/events/wedding`의 "진행 중인 웨딩 이벤트" 두 번째 사진에서
+D-30 웨딩 올킬 이벤트 여성 손 오류를 발견. Google Drive 원본 이미지
+`G:\내 드라이브\이벤트\26년 3월 이벤트 이미지\웨딩이벤트\Gemini_Generated_Image_4j56s24j56s24j56.png`
+로 교체 요청.
+
+### 처리
+- 두 번째 이벤트 카드는 HTML상 `긴급구조대 2순위 이벤트` 자산을 사용:
+  `assets/26 march wedding/긴급구조대 2순위 .png/.webp`
+- 제공 이미지가 기존 자산과 동일한 `768x1376`이라 레이아웃 변경 없이 교체.
+- PNG는 원본 Gemini 파일과 동일 해시로 복사.
+- WebP는 기존 최적화 기준과 맞춰 `sharp(...).webp({ quality: 82 })`로 재생성.
+- `/assets/*`가 `Cache-Control: public, max-age=31536000, immutable`이라
+  기존 방문자 캐시를 피하려고 해당 `<source>`/`<img>`에 `?v=20260604` 추가.
+
+### 검증/배포
+- `npm test` 통과.
+- `npx vercel deploy --prod --yes`로 프로덕션 배포.
+- 배포 ID: `dpl_Dv3pEVVqGSpE94L7MYdabmb2B8Cg`
+- 운영 alias: `https://kyurim-webpage.vercel.app`
+- 운영 HTML에서 `v=20260604` 확인.
+- 운영 WebP 원격 해시와 로컬 WebP 해시 일치 확인.
+- Playwright 모바일 뷰포트에서 두 번째 이벤트 이미지가 새 Gemini 이미지로 렌더링되는 것 확인.
+
+### 변경 파일
+- `assets/26 march wedding/긴급구조대 2순위 .png`
+- `assets/26 march wedding/긴급구조대 2순위 .webp`
+- `events/wedding/index.html`
+
 ## 2026-05-16: krcj LUXE Enhancement Layer 적용 + 잡지 톤 작은 글씨 정리
 
 ### Context
