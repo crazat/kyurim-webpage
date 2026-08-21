@@ -14,8 +14,18 @@
       "statusCode": 301
     },
     {
+      "source": "/events/skin/",
+      "destination": "https://recover-clinic.kr/scar/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/skin/:path*",
       "destination": "https://recover-clinic.kr/scar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/diet/",
+      "destination": "https://recover-clinic.kr/recover-diet/",
       "statusCode": 301
     },
     {
@@ -24,12 +34,27 @@
       "statusCode": 301
     },
     {
+      "source": "/events/body/",
+      "destination": "https://recover-clinic.kr/recover-balance/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/body/:path*",
       "destination": "https://recover-clinic.kr/recover-balance/",
       "statusCode": 301
     },
     {
+      "source": "/events/pain/",
+      "destination": "https://recover-clinic.kr/clinic-info/",
+      "statusCode": 301
+    },
+    {
       "source": "/events/pain/:path*",
+      "destination": "https://recover-clinic.kr/clinic-info/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wedding/",
       "destination": "https://recover-clinic.kr/clinic-info/",
       "statusCode": 301
     },
