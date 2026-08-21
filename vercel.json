@@ -1,6 +1,79 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "",
   "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/skin/:path*",
+      "destination": "https://recover-clinic.kr/scar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/diet/:path*",
+      "destination": "https://recover-clinic.kr/recover-diet/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/body/:path*",
+      "destination": "https://recover-clinic.kr/recover-balance/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/pain/:path*",
+      "destination": "https://recover-clinic.kr/clinic-info/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events/wedding/:path*",
+      "destination": "https://recover-clinic.kr/clinic-info/",
+      "statusCode": 301
+    },
+    {
+      "source": "/board.html",
+      "destination": "https://recover-clinic.kr/clinical-evidence/",
+      "statusCode": 301
+    },
+    {
+      "source": "/review.html",
+      "destination": "https://recover-clinic.kr/clinical-evidence/",
+      "statusCode": 301
+    },
+    {
+      "source": "/offline.html",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.backup.html",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index-spring-backup.html",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/kyurim-webpage/:path*",
+      "destination": "https://recover-clinic.kr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://recover-clinic.kr/sitemap.xml",
+      "statusCode": 301
+    }
+  ],
   "images": {
     "sizes": [640, 750, 828, 1080, 1200],
     "domains": [],

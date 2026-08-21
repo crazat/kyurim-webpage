@@ -4,8 +4,9 @@
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://kyurim-webpage.vercel.app/sitemap.xml
+# This legacy host now redirects to RECOVER Clinic Gangnam.
+# Keep the old URLs crawlable so search engines can process the permanent move.
+Sitemap: https://recover-clinic.kr/sitemap.xml
 
 # Disallow backup and development files
 Disallow: /*.backup.html
