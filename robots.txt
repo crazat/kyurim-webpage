@@ -13,5 +13,5 @@ Disallow: /*.backup.html
 Disallow: /optimize-images.js
 Disallow: /convert-to-picture.js
 
-# Allow all crawlers to index assets
-Allow: /assets/
+# Images on this legacy host (including before/after photos) must not be indexed.
+Disallow: /assets/
