@@ -1822,7 +1822,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const forms = document.querySelectorAll('form[name="submit-to-google-sheet"]');
 
     // Google Apps Script URL (기존 연동된 URL)
-    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzqi91kECbIuw8PTK0LygMYsy2D4uyQi272PEDIhgepeN3RHCwjbrqfYfeebAdhGoD_/exec';
+    const GOOGLE_SCRIPT_URL = '';
 
     // 전화번호 유효성 검사 패턴 (휴대폰 + 유선 모두 지원)
     // 010-1234-5678, 02-123-4567, 043-224-1075 등

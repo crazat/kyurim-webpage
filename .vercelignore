@@ -12,3 +12,9 @@ optimize-images.sh
 *.backup.html
 script-spring-backup.js
 events/**/*-spring-backup.html
+
+# Patient before/after photos: no longer served from this legacy host.
+# Whether to delete them from the repository (and its history) is the
+# clinic's decision; until then they are simply not deployed.
+assets/ba_*
+assets/**/ba_*

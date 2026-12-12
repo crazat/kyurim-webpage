@@ -1258,7 +1258,8 @@
     var form = document.getElementById('inquiryForm');
     var statusEl = document.getElementById('inquiryStatus');
     var submitBtn = document.getElementById('inquirySubmit');
-    var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzqi91kECbIuw8PTK0LygMYsy2D4uyQi272PEDIhgepeN3RHCwjbrqfYfeebAdhGoD_/exec';
+    // Legacy lead endpoint removed: this host only redirects to recover-clinic.kr now.
+    var SCRIPT_URL = '';
 
     function setStatus(msg, color) {
         if (!statusEl) return;
